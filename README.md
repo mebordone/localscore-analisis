@@ -1,5 +1,7 @@
 # Análisis del benchmark LocalScore para selección de modelos en hardware local
 
+*Code and data behind a CACIC 2026 short paper on which local language models run interactively on which hardware, built on Mozilla AI's LocalScore benchmark (3,783 runs). Spanish documentation below.*
+
 Código y datos de soporte de los papers:
 
 > Bordone, M. (2026). Short paper CACIC 2026 on local LLM deployment and hardware × model interactivity profiles (3,783 LocalScore runs). Author PDF: [`reports/cacic-2026/Bordone_CACIC2026_ShortPaper.pdf`](reports/cacic-2026/Bordone_CACIC2026_ShortPaper.pdf). Proceedings: https://sedici.unlp.edu.ar/handle/10915/201364 (pp. 289-293).
